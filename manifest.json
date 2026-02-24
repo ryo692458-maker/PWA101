@@ -1,0 +1,23 @@
+{
+  "name": "競輪AI KAI-X (Ver.10.2 Ultimate Hybrid)",
+  "short_name": "KAI-X v10.2H",
+  "description": "競輪予想AI KAI-X Ver.10.2 - 類似万車券発掘(Phantom Twins)ハイブリッドエンジン搭載",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#f1f5f9",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
